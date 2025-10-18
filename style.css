@@ -1,0 +1,76 @@
+/* style.css */
+
+/* Basic Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+
+/* Navigation */
+nav {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #004085; padding: 10px 20px; color: #fff;
+}
+nav .logo a { color: #fff; text-decoration: none; font-size: 1.2em; }
+nav ul {
+  list-style: none; display: flex;
+}
+nav ul li { margin-left: 20px; }
+nav ul li a { color: #fff; text-decoration: none; }
+.menu-toggle { display: none; font-size: 1.5em; color: #fff; cursor: pointer; }
+
+/* Hero Section */
+#hero {
+  background: url('https://cdn.pixabay.com/photo/2016/11/29/01/36/businessman-1866582_1280.jpg') 
+              no-repeat center/cover;
+  color: #fff; text-align: center; padding: 100px 20px;
+}
+#hero h1 { font-size: 2.5em; margin-bottom: 0.5em; }
+#hero p { font-size: 1.2em; margin-bottom: 1em; }
+#hero .btn {
+  background: #ffc107; color: #000; padding: 10px 20px;
+  text-decoration: none; font-weight: bold;
+}
+
+/* Sections */
+section { padding: 60px 20px; max-width: 800px; margin: auto; }
+section h2 { margin-bottom: 20px; color: #004085; }
+section p, section ul { margin-bottom: 20px; }
+section ul { list-style: disc inside; }
+section ul li { margin-bottom: 10px; }
+
+/* Video */
+.video-container { text-align: center; }
+.video-container iframe { width: 100%; max-width: 600px; height: 340px; }
+
+/* Form */
+#register form { display: grid; gap: 10px; max-width: 400px; }
+#register label { font-weight: bold; }
+#register input, #register select { padding: 8px; width: 100%; }
+#register button {
+  background: #004085; color: #fff; border: none; padding: 10px; font-size: 1em;
+  cursor: pointer;
+}
+#register button:hover { background: #003366; }
+
+/* Testimonials */
+#testimonials { background: #f8f9fa; }
+.testimonial {
+  margin-bottom: 20px; padding: 20px; background: #fff; border-left: 4px solid #004085;
+}
+.testimonial p:first-child { font-style: italic; }
+.testimonial strong { color: #004085; }
+
+/* FAQ */
+.faq-item { margin-bottom: 15px; }
+.faq-item h4 { font-size: 1.1em; margin-bottom: 5px; color: #004085; }
+
+/* Footer */
+footer { background: #004085; color: #fff; text-align: center; padding: 15px; }
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  nav ul { display: none; flex-direction: column; background: #004085; width: 100%; }
+  nav ul.open { display: flex; }
+  nav ul li { margin: 10px 0; text-align: center; }
+  .menu-toggle { display: block; }
+  #hero { padding: 60px 20px; }
+}
